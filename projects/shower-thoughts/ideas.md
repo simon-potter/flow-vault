@@ -13,6 +13,8 @@ created_at: 2026-06-07
 
 - **When all software is easy to reproduce:** Be first, be fast, get in front of people. Then accept it will never be Microsoft. (The strategy in a world of commoditized building tools: speed and market presence beat perfection and feature-completeness. The winner is who ships first and gets users, not who builds the most defensible moat.)
 
+- **I really need to focus on qualifying demand and need before initiating anything.** (This is the inversion of the builder's trap. Talk to customers about their pain FIRST, before writing code. The pre-bet-framework is designed to force this. Don't build features, build markets.)
+
 ## Tools & Resources to Explore
 
 - **textfold** (GitHub) — https://github.com/chenxiachan/textfold
