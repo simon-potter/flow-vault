@@ -34,6 +34,12 @@ created_at: 2026-06-07
   - Observation: "I'm always looking for something extra to split my attention" — This might not be a productivity problem. It might be a signal that the current thing doesn't feel like enough (because there's no shared purpose, no team).
   - Hypothesis to explore: What if the issue isn't the work, but the loneliness of doing it alone?
 
+- **Don't forget the original constraint:** Running own businesses was specifically for flexibility — where I work, when I work, ability to spend time with family in Australia.
+  - Current trap: About to lock into new business commitments that might remove that flexibility.
+  - Question: Which new bets preserve flexibility vs. which ones demand hyper-commitment / physical presence?
+  - Critical reframe: When evaluating TrueText, consulting, new ventures — does it let me stay flexible on location/time? Or am I trading away the one thing the original businesses were supposed to give me?
+  - This is a KEY constraint for the pre-bet framework that wasn't explicit until now.
+
 ## Tools & Resources to Explore
 
 - **textfold** (GitHub) — https://github.com/chenxiachan/textfold
