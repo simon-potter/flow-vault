@@ -15,6 +15,14 @@ created_at: 2026-06-07
 
 - **I really need to focus on qualifying demand and need before initiating anything.** (This is the inversion of the builder's trap. Talk to customers about their pain FIRST, before writing code. The pre-bet-framework is designed to force this. Don't build features, build markets.)
 
+## Meta-Framework Questions (Triage Later)
+
+- **How do I find my purpose? Is it what makes me happy?** 
+  - Context: Had reasons to do certain things to build up cash. Built businesses out of obligation/survival. Now have some stability, want direction beyond just financial constraint.
+  - The real question underneath: Why don't I feel completely at ease with what I'm doing? Not motivated. No direction.
+  - This isn't about allocating "distraction vs. steps along the way" — that only makes sense if you know the destination. First need to know: What am I actually trying to move toward (vs. away from)?
+  - Need a framework to work this out before making new business bets. Otherwise risk repeating the same cycle (obligation → work → stability → emptiness).
+
 ## Tools & Resources to Explore
 
 - **textfold** (GitHub) — https://github.com/chenxiachan/textfold
