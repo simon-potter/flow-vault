@@ -28,6 +28,12 @@ created_at: 2026-06-07
   - Simplification might mean: cut options, accept you can't optimize everything, or accept you can't see the full picture yet.
   - Core insight: Complexity comes from trying to solve for too many variables at once. What if you picked ONE and let the rest resolve around it?
 
+- **Is it the team aspect?** Don't feel part of a team working towards anything. Work is solo or disconnected. This might be the real dissatisfaction, not the work itself.
+  - Pattern: Quizzic (10 years) also got boring. So it's not about "find the right thing and stick with it."
+  - The attention span question: Am I genuinely restless/need novelty? Or am I using novelty as an escape from something missing?
+  - Observation: "I'm always looking for something extra to split my attention" — This might not be a productivity problem. It might be a signal that the current thing doesn't feel like enough (because there's no shared purpose, no team).
+  - Hypothesis to explore: What if the issue isn't the work, but the loneliness of doing it alone?
+
 ## Tools & Resources to Explore
 
 - **textfold** (GitHub) — https://github.com/chenxiachan/textfold
