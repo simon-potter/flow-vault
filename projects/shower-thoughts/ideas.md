@@ -23,6 +23,11 @@ created_at: 2026-06-07
   - This isn't about allocating "distraction vs. steps along the way" — that only makes sense if you know the destination. First need to know: What am I actually trying to move toward (vs. away from)?
   - Need a framework to work this out before making new business bets. Otherwise risk repeating the same cycle (obligation → work → stability → emptiness).
 
+- **Complexity trap:** So many variables (who, where, doing what). Got here because of choices. Now it's complicated. Need to simplify.
+  - The paradox: You can see clearly how you got into this mess (choices + time = current state), but can't see clearly where to go next.
+  - Simplification might mean: cut options, accept you can't optimize everything, or accept you can't see the full picture yet.
+  - Core insight: Complexity comes from trying to solve for too many variables at once. What if you picked ONE and let the rest resolve around it?
+
 ## Tools & Resources to Explore
 
 - **textfold** (GitHub) — https://github.com/chenxiachan/textfold
