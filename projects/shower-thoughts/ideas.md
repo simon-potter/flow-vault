@@ -40,6 +40,12 @@ created_at: 2026-06-07
   - Critical reframe: When evaluating TrueText, consulting, new ventures — does it let me stay flexible on location/time? Or am I trading away the one thing the original businesses were supposed to give me?
   - This is a KEY constraint for the pre-bet framework that wasn't explicit until now.
 
+- **If it's close enough to ChatGPT, it's probably not a great bet.** (Watched video on "5 things you can code once and sell repeatedly" — triggered realization about defensibility and moat)
+  - Corollary: Anything ChatGPT can generate in 2 minutes, customers can generate in 2 minutes. No competitive advantage = no business.
+  - Also: This nervousness around subscription models. Really questioning whether Invisico should even be subscription-based.
+  - Tension: Subscriptions lock you into ongoing support/commitment (removes flexibility). One-time sales are closer to "build once, sell repeatedly, then move on."
+  - Framework question: Does your business model itself remove the flexibility you wanted?
+
 ## Tools & Resources to Explore
 
 - **textfold** (GitHub) — https://github.com/chenxiachan/textfold
